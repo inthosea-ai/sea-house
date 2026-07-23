@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>约技 - AI驱动的同城兴趣技能预约平台</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">约</div>
+        <div>
+          <h1>约技</h1>
+          <p>AI驱动的同城兴趣技能预约平台</p>
+        </div>
+      </div>
+      <nav class="nav" id="tabNav"></nav>
+      <div class="role-box">
+        <span id="roleLabel">消费者模式</span>
+        <button class="ghost-btn" id="roleToggle">切换身份</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="city-btn" id="cityButton">广州</button>
+        <div class="search-wrap">
+          <input id="globalSearch" placeholder="搜索接妆、摄影、假发造型">
+          <button id="searchButton">搜索</button>
+        </div>
+        <button class="icon-btn" id="messageButton">消息</button>
+      </header>
+      <section id="view" class="view"></section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <div class="modal-mask" id="modalMask"></div>
+
+  <script src="./src/data.js"></script>
+  <script src="./src/core.js"></script>
+  <script src="./src/app.js"></script>
+</body>
+</html>
